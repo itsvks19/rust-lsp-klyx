@@ -1,0 +1,11 @@
+id = "rust-analyzer"
+name = "Rust"
+version = "0.0.1"
+schema_version = 1
+authors = ["Vivek"]
+description = "Rust language support."
+repository = "https://github.com/itsvks19/rust-lsp-klyx"
+
+[language_servers.rust-analyzer]
+name = "rust-analyzer"
+languages = ["Rust"]
