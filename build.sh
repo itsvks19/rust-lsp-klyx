@@ -15,12 +15,12 @@ rm -rf output/
 mkdir -p output/
 
 echo -e "${YELLOW}Compiling to WebAssembly...${NC}"
-cargo build --target wasm32-wasip1 --release
+cargo build --target wasm32-wasip2 --release
 
 WASM_FILE_NAME=$(grep '^name = ' Cargo.toml | cut -d '"' -f 2 | sed 's/[ -]/_/g')
 
 # check if the WASM file was created
-WASM_FILE="target/wasm32-wasip1/release/${WASM_FILE_NAME}.wasm"
+WASM_FILE="target/wasm32-wasip2/release/${WASM_FILE_NAME}.wasm"
 if [ ! -f "$WASM_FILE" ]; then
     echo -e "${RED}Error: WASM file not found at $WASM_FILE${NC}"
     exit 1
